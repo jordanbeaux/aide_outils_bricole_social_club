@@ -1,0 +1,23 @@
+{
+  "slug": "scie-a-ruban",
+  "name": "Scie à ruban",
+  "brand": "",
+  "model": "",
+  "photo": {
+    "src": "",
+    "alt": ""
+  },
+  "summary": "",
+  "uses": {
+    "description": "",
+    "examples": []
+  },
+  "limits": {
+    "cannotDo": []
+  },
+  "beforeStart": [],
+  "operationSteps": [],
+  "ppe": [],
+  "practicalGuides": [],
+  "manualUrl": ""
+}

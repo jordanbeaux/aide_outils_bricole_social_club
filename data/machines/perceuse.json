@@ -1,0 +1,23 @@
+{
+  "slug": "perceuse1",
+  "name": "Perceuse_test_1",
+  "brand": "Toto",
+  "model": "Tata",
+  "photo": {
+    "src": "assets/perceuse_1.jpg",
+    "alt": "perceuse_1"
+  },
+  "summary": "Perceuse pour faire des trous, des p'tits trous, toujours des p'tits trous",
+  "uses": {
+    "description": "Percer des trous",
+    "examples": ["Percer des trous dans du bois", "Percer des trous dans du métal"]
+  },
+  "limits": {
+    "cannotDo": ["Percer des trous dans du béton"]
+  },
+  "beforeStart": ["Vérifier que la perceuse est bien branchée", "Vérifier que la mèche est bien fixée"],
+  "operationSteps": ["Allumer la perceuse", "Mettre la mèche en contact avec le matériau", "Appuyer sur la gâchette pour percer"],
+  "ppe": ["Casque de protection", "Gants de protection"],
+  "practicalGuides": [],
+  "manualUrl": "https://www.outilonline.com/catalog/bosch/notice_perceuse_PSB_universal_Bosch.pdf"
+}

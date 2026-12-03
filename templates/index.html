@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="Fiches pratiques des machines de l'atelier associatif.">
+  <title>Machines de l’atelier — Fiches pratiques</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Accueil — Machines de l’atelier">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Atelier associatif<small>Fiches machines</small></span>
+    </a>
+    <span class="header-note">Repères pratiques, directement sur votre téléphone</span>
+  </header>
+
+  <main id="contenu">
+    <section class="hero">
+      <p class="eyebrow">Bienvenue à l’atelier</p>
+      <h1>La bonne information,<br>au bon moment.</h1>
+      <p class="hero-copy">Choisissez une machine ou scannez son QR code pour retrouver sa fiche. Les informations sont maintenues dans des fichiers JSON puis transformées en pages lisibles sur téléphone.</p>
+      <a class="button button-light" href="#machines">Voir les machines <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="content-section" id="machines" aria-labelledby="machines-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow eyebrow-dark">Dans l’atelier</p>
+          <h2 id="machines-title">Choisir une machine</h2>
+        </div>
+        <p class="section-intro">Chaque fiche a une adresse permanente, adaptée à un QR code.</p>
+      </div>
+
+      <div class="machine-grid">
+        {{MACHINE_CARDS}}
+      </div>
+      <p class="notice"><span class="notice-icon" aria-hidden="true">i</span> Les indications de sécurité et d’utilisation doivent correspondre au modèle exact et être relues par une personne compétente. Une fiche ne remplace pas une démonstration ou une formation lorsqu’elle est nécessaire.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Atelier associatif — fiches pratiques</span>
+  </footer>
+</body>
+</html>
