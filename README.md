@@ -43,13 +43,13 @@ Après chaque modification, relancer `node tools/build.mjs`. Le générateur val
 
 ## GitHub Pages
 
-Le workflow `.github/workflows/deploy.yml` reconstruit le site puis publie `dist/` lorsque le projet autonome est placé à la racine de son propre dépôt GitHub et qu’un changement est poussé sur `main`. Il peut aussi être lancé depuis **Actions**.
+Le workflow `.github/workflows/deploy.yml` reconstruit le site puis publie `dist/` lorsque le projet autonome est placé à la racine de son propre dépôt GitHub et qu’un changement est poussé sur `master`. Il peut aussi être lancé depuis **Actions**.
 
 1. Dans GitHub, ouvrir **Settings** → **Pages** et choisir **GitHub Actions** comme source.
-2. Pousser les modifications sur `main` ou lancer le workflow.
+2. Pousser les modifications sur `master` ou lancer le workflow.
 3. Vérifier l’URL produite sur téléphone avant de créer les QR codes.
 
-Si la branche principale porte un autre nom, modifier `branches` dans le workflow. Ce projet n’a pas été déployé.
+Si la branche principale porte un autre nom, modifier `branches` dans le workflow. Ce projet n’a pas encore été déployé.
 
 ## Exporter / héberger ailleurs
 
