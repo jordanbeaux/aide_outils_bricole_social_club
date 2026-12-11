@@ -1,8 +1,8 @@
 {
   "slug": "perceuse1",
   "name": "Perceuse/visseuse",
-  "brand": "Toto",
-  "model": "Tata",
+  "categorie": "outillage électroportatif",
+  "niveau_difficulte_usage": "Débutant",
   "photo": {
     "src": "assets/perceuse_1.jpg",
     "alt": "perceuse_1"

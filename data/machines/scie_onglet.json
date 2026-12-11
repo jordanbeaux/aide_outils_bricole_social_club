@@ -1,0 +1,30 @@
+{
+  "slug": "scie-onglet",
+  "name": "Scie à onglet",
+  "categorie": "machine-outil stationnaire",
+  "niveau_difficulte_usage": "Intermédiaire",
+  "photo": {
+    "src": "assets/scie_onglet.png",
+    "alt": "scie_onglet"
+  },
+  "summary": "Rien à voir avec la pièce de viande",
+  "uses": {
+    "description": "Réaliser des coupes droites ou d'angle dans des pièces de bois, avec précision."
+  },
+  "ppe": ["Lunettes de protection", "Casque anti-bruit", "Masque anti-poussière"],
+  "operationSteps": [
+    "Si tu découvres l'outil, demande une explication à une personne bénévole",
+    "Mettre les EPI et vérifier que la lame et son protecteur sont en bon état",
+    "Régler l'angle de coupe machine arrêtée ; débrancher la scie avant tout réglage ou changement de lame",
+    "Poser la pièce contre le guide et la fixer avec le serre-joint ; vérifier que la lame ne touchera ni l'établi ni le serre-joint",
+    "Garder les mains hors de la zone de coupe et ne jamais tenir la pièce à proximité de la lame",
+    "Démarrer la scie et attendre que la lame atteigne sa vitesse avant de couper",
+    "Abaisser la lame régulièrement sans forcer, puis relâcher la gâchette et attendre l'arrêt complet avant de relever la tête",
+    "Débrancher la scie et attendre l'arrêt complet avant de retirer les chutes ou de nettoyer"
+  ],
+  "practicalGuides": ["Choisir une lame adaptée au matériau et à la coupe", "Vérifier la capacité de coupe maximale indiquée pour la machine"],
+  "limits": {
+    "cannotDo": ["Ne permet pas le délignage de longues planches ; utiliser une scie sur table ou une scie circulaire", "Ne pas couper de matériaux non compatibles avec la lame"]
+  },
+  "manualUrl": "https://media.castorama.fr/is/content/Castorama/3663602797258_prd_FR_CFpdf"
+}

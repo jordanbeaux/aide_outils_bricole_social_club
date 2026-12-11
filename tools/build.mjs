@@ -36,8 +36,8 @@ function validateMachine(machine, sourceName) {
     throw new Error(`${label} slug must contain lowercase letters, digits and hyphens only`);
   }
   assertString(machine.name, `${label} name`, { required: true });
-  assertString(machine.brand, `${label} brand`);
-  assertString(machine.model, `${label} model`);
+  assertString(machine.categorie, `${label} categorie`);
+  assertString(machine.niveau_difficulte_usage, `${label} niveau_difficulte_usage`);
   assertString(machine.summary, `${label} summary`);
   assertString(machine.manualUrl, `${label} manualUrl`);
 
@@ -112,8 +112,8 @@ function details(title, body, open = true) {
 
 function missingRequiredContent(machine) {
   const required = [
-    ["marque", machine.brand],
-    ["modèle", machine.model],
+    ["catégorie", machine.categorie],
+    ["difficulté d’utilisation", machine.niveau_difficulte_usage],
     ["photo", machine.photo.src],
     ["résumé", machine.summary],
     ["description des usages", machine.uses.description],
@@ -193,8 +193,8 @@ function renderMachinePage(template, machine, index) {
     DRAFT_BANNER: draftBanner,
     MACHINE_SECTIONS: renderMachineSections(machine),
     MACHINE_PHOTO: photo,
-    MACHINE_BRAND: escapeHtml(machine.brand || "À compléter"),
-    MACHINE_MODEL: escapeHtml(machine.model || "À compléter"),
+    MACHINE_CATEGORY: escapeHtml(machine.categorie || "À compléter"),
+    MACHINE_DIFFICULTY: escapeHtml(machine.niveau_difficulte_usage || "À compléter"),
     MACHINE_SLUG: machine.slug,
   }, `${machine.slug} template`);
 }

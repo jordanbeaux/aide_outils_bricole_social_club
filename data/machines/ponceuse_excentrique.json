@@ -1,0 +1,29 @@
+{
+  "slug": "ponceuse-excentrique",
+  "name": "Ponceuse excentrique",
+  "categorie": "outilage électroportatif",
+  "niveau_difficulte_usage": "Intermédiaire",
+  "photo": {
+    "src": "assets/ponceuse_excentrique.png",
+    "alt": "ponceuse_excentrique"
+  },
+  "summary": "Une ponceuse qui sort du cadre, mais jamais de la surface !",
+  "uses": {
+    "description": "Poncer et finir des surfaces planes ou légèrement courbes, notamment en bois, peinture ou vernis."
+  },
+  "ppe": ["Lunettes de protection", "Casque anti-bruit", "Masque anti-poussière", "Attacher les cheveux et retirer bijoux et vêtements flottants", "Ne pas porter de gants"],
+  "operationSteps": [
+    "Si tu découvres l'outil, demande une explication à une personne bénévole",
+    "Mettre les EPI et choisir un disque abrasif adapté au travail ; vérifier qu'il est bien fixé et en bon état",
+    "Installer le sac à poussière ou raccorder l'aspiration, puis fixer solidement la pièce dans un étau ou autre moyen adapté",
+    "Tenir la ponceuse à deux mains et la démarrer avant de poser le plateau sur la pièce",
+    "Garder le plateau à plat et déplacer l'outil régulièrement en passes qui se chevauchent, sans appuyer fort ni rester au même endroit",
+    "Éteindre l'outil et attendre l'arrêt complet du plateau avant de le poser",
+    "Débrancher l'outil avant de changer le disque ou de le nettoyer"
+  ],
+  "practicalGuides": ["Choisir le grain du disque selon le travail, en commençant par un grain grossier puis plus fin si nécessaire", "Nettoyer l'outil et la poussière après utilisation"],
+  "limits": {
+    "cannotDo": ["Ne ponce pas correctement les angles et les recoins ; utiliser une ponceuse triangulaire ou une cale à poncer", "Pour un décapage important, préférer une ponceuse à bande"]
+  },
+  "manualUrl": "https://media.castorama.fr/is/content/Castorama/5052931313778_PONCEUSE_ORBITAL_MSOS300_MAC1"
+}

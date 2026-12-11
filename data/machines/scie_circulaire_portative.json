@@ -1,8 +1,8 @@
 {
   "slug": "scie-circulaire-portative",
   "name": "Scie circulaire portative",
-  "brand": "Baba",
-  "model": "Bobo",
+  "categorie": "outilage électroportatif",
+  "niveau_difficulte_usage": "Intermédiaire",
   "photo": {
     "src": "assets/scie_circulaire_portative.png",
     "alt": "scie_circulaire_portative"

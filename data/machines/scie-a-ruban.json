@@ -1,8 +1,8 @@
 {
   "slug": "scie-a-ruban",
   "name": "Scie à ruban",
-  "brand": "Tutu",
-  "model": "titi",
+  "categorie": "machine-outil stationnaire",
+  "niveau_difficulte_usage": "Intermédiaire",
   "photo": {
     "src": "assets/scie_ruban.png",
     "alt": "scie_ruban"

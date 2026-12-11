@@ -1,0 +1,29 @@
+{
+  "slug": "ponceuse-a-bande",
+  "name": "Ponceuse à bande",
+  "categorie": "machine-outil stationnaire",
+  "niveau_difficulte_usage": "Débutant",
+  "photo": {
+    "src": "assets/ponceuse_a_bande.jpg",
+    "alt": "ponceuse_a_bande"
+  },
+  "summary": "Ponce Alphonce, ponce !",
+  "uses": {
+    "description": "Poncer rapidement de grandes surfaces planes, dégrossir le bois ou retirer une ancienne finition."
+  },
+  "ppe": ["Lunettes de protection", "Casque anti-bruit", "Masque anti-poussière", "Attacher les cheveux et retirer bijoux et vêtements flottants", "Ne pas porter de gants"],
+  "operationSteps": [
+    "Si tu découvres l'outil, demande une explication à une personne bénévole",
+    "Mettre les EPI et vérifier que la bande de ponçage est en bon état, correctement montée et adaptée au travail",
+    "Installer le sac à poussière, puis fixer solidement la pièce à poncer",
+    "Tenir la ponceuse à deux mains ou installer là sur son socle, et la démarrer avant de poncer",
+    "Garder la semelle à plat, suivre le sens du fil du bois et déplacer l'outil régulièrement sans appuyer fort",
+    "Éteindre l'outil et attendre l'arrêt complet de la bande avant de le poser",
+    "Débrancher l'outil avant de changer la bande ou de la nettoyer"
+  ],
+  "practicalGuides": ["Choisir le grain de bande selon le travail, en commençant par un grain grossier puis plus fin si nécessaire", "Nettoyer l'outil et la poussière après utilisation"],
+  "limits": {
+    "cannotDo": ["Peu adaptée aux petites pièces, aux formes courbes et au ponçage de finition ; préférer une ponceuse excentrique ou une cale à poncer"]
+  },
+  "manualUrl": "https://media.castorama.fr/is/content/Castorama/5052931316885_PONCEUSE_A_BANDE_MEBS900_MAC"
+}

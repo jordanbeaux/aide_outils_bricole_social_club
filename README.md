@@ -22,7 +22,8 @@ Champs d’une fiche :
 | Champ JSON | Contenu |
 |---|---|
 | `slug`, `name` | Adresse stable et nom de la machine |
-| `brand`, `model` | Marque et modèle exacts |
+| `categorie` | Catégorie de l’outil (ex. outillage électroportatif, machine-outil stationnaire) |
+| `niveau_difficulte_usage` | Niveau de difficulté d’utilisation |
 | `photo.src`, `photo.alt` | Chemin relatif depuis le projet, dans `assets/`, et description de l’image |
 | `summary` | Présentation courte de la machine |
 | `uses.description` | Description textuelle de l’utilité de la machine |

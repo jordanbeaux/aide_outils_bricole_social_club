@@ -1,0 +1,29 @@
+{
+  "slug": "perceuse-colonne",
+  "name": "Perceuse à colonne",
+  "categorie": "machine-outil stationnaire",
+  "niveau_difficulte_usage": "Intermédiaire",
+  "photo": {
+    "src": "assets/perceuse_a_colonne.png",
+    "alt": "perceuse_a_colonne"
+  },
+  "summary": "Rien à voir avec la ville",
+  "uses": {
+    "description": "Percer des trous avec une grande précision grâce à sa colonne verticale qui maintient le foret en position et permet un perçage droit et stable."
+  },
+  "ppe": ["Casque anti-bruit", "Selon matériau percé : lunettes/masque anti-poussière", "Si cheveux longs, se les attacher"],
+  "operationSteps": [
+    "Mettre les EPI et attacher cheveux, bijoux et vêtements flottants",
+    "Machine arrêtée et débranchée, installer un foret adapté au matériau et au diamètre souhaité, puis serrer le mandrin",
+    "Régler la vitesse selon le foret et le matériau, puis ajuster la table et la profondeur de perçage",
+    "Fixer fermement la pièce avec un étau ou des serre-joints ; ne jamais la tenir à la main",
+    "Retirer la clé du mandrin et abaisser le protecteur avant de démarrer",
+    "Démarrer la machine et descendre le foret progressivement, sans forcer",
+    "Arrêter la machine et attendre l'immobilisation complète avant de retirer la pièce ou les copeaux"
+  ],
+  "practicalGuides": ["Débrancher la machine avant tout réglage ou changement de foret", "Retirer les copeaux avec une brosse, jamais à la main"],
+  "limits": {
+    "cannotDo": ["Ne pas percer une pièce instable ou tenue à la main", "Ne pas utiliser pour percer la maçonnerie"]
+  },
+  "manualUrl": "https://media.castorama.fr/is/content/Castorama/Marketplace/8025191806622_prd_FR_CF_MP"
+}
