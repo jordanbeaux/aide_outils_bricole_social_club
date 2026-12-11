@@ -1,0 +1,35 @@
+{
+  "slug": "scie-circulaire-portative",
+  "name": "Scie circulaire portative",
+  "brand": "Baba",
+  "model": "Bobo",
+  "photo": {
+    "src": "assets/scie_circulaire_portative.png",
+    "alt": "scie_circulaire_portative"
+  },
+  "summary": "A qui sont ces scies circulaires qui sifflent sur vos têtes ?",
+  "uses": {
+    "description": "Scier droit (découper droit de grandes pièces de bois)"
+  },
+  "ppe": ["Casque anti-bruit", " lunettes/masque anti-poussière", "les proposer aux bricoleur·euses autour de soi"],
+  "operationSteps": [
+    "Si tu découvres l'outil, demande à la personne bénévole une explication complète",
+    "Avant tout, vérifier que les éléments de l'outil sont bien en place (lame, plateau de coupe) et penser à s'équiper d'EPI",
+    "Éviter que tout élément pendant ne se retrouve près de la lame : cheveux, câble d'alimentation de la scie, vêtements, écharpe, cordons de sweat, etc.",
+    "Préparer la pièce : enlever les clous, vis et autres pièces métalliques dans le bois à découper, car la lame ne supporte pas le métal",
+    "S'aider d'un tracé droit au crayon ou d'un guide le long de la découpe, sans couper en virage, et prendre en compte l'épaisseur de la lame dans la découpe finale",
+    "Bloquer la pièce de bois à travailler avec un étau, un serre-joint ou un autre moyen adapté, et anticiper la chute des morceaux de bois découpés",
+    "Vérifier qu'on ne va pas découper l'établi et, si besoin, placer une pièce de bois sacrificielle en dessous",
+    "Hors tension, régler la profondeur de lame en fonction de l'épaisseur du bois à découper",
+    "Hors tension, régler l'angle de coupe entre 90° et 45°",
+    "Tenir l'outil avec les deux mains et se positionner hors de la trajectoire de la lame",
+    "Mettre l'outil en marche avant le contact avec la pièce à usiner, afin qu'il attaque la matière à pleine vitesse",
+    "Avancer doucement au début, puis plus rapidement en régulant la vitesse pour ne pas forcer, sans aller trop lentement",
+    "Ne pas reculer. Si l'outil force, l'arrêter, le sortir de la matière, reprendre plus en amont et repasser à l'endroit concerné"
+  ],
+  "practicalGuides": ["Changer/affuter la lame"],
+  "limits": {
+    "cannotDo": ["Que des découpes droites (pour des découpes en arrondi, utiliser scie sauteuse ou scie à ruban)", "Selon le diamètre de la lame, épaisseur maximale de coupe", "Pour faire des découpes ''à la chaine'', c'est plus pratique d'utiliser la scie sur table"]
+  },
+  "manualUrl": "https://media.castorama.fr/is/content/Castorama/4007430230423_prd_FR_CFpdf"
+}

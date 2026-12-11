@@ -1,6 +1,6 @@
 {
   "slug": "perceuse1",
-  "name": "Perceuse_test_1",
+  "name": "Perceuse/visseuse",
   "brand": "Toto",
   "model": "Tata",
   "photo": {
@@ -9,15 +9,24 @@
   },
   "summary": "Perceuse pour faire des trous, des p'tits trous, toujours des p'tits trous",
   "uses": {
-    "description": "Percer des trous",
-    "examples": ["Percer des trous dans du bois", "Percer des trous dans du métal"]
+    "description": "Percer des trous"
   },
+  "ppe": ["Casque anti-bruit", "Selon matériau percé : lunettes/masque anti-poussière"],
+  "operationSteps": [
+    "Avant tout, penser à s'équiper d'EPI",
+    "Bloquer la pièce à travailler avec un étau, un serre-joint ou un autre moyen adapté",
+    "Pour visser : fixer dans la mâchoire de l'outil un porte-embout puis un embout adapté à la tête de vis choisie (Torx, cruciforme, etc.) sans jeu, afin d'éviter de déformer la tête de vis",
+    "Pour percer : fixer dans la mâchoire de l'outil un foret adapté au diamètre du trou souhaité et au matériau percé : bois, béton ou métal",
+    "Régler la puissance rotative (le couple) de l'outil avec la bague numérotée au niveau du foret",
+    "Pour le vissage, régler l'outil sur une rotation horaire en poussant le bouton avec le doigt à droite de la machine",
+    "Pour le dévissage, régler l'outil sur une rotation antihoraire en poussant le bouton avec le doigt à gauche de la machine",
+    "Pour le perçage, régler l'outil sur une rotation horaire continue en poussant le bouton avec le doigt à droite de la machine",
+    "Avant d'insérer une vis dans du bois, prépercer un trou de 3 mm pour éviter de fendre le bois",
+    "Clipser la batterie, utiliser l'outil avec les deux mains, appuyer fermement et travailler bien perpendiculairement, que ce soit pour visser ou dévisser"
+  ],
+  "practicalGuides": ["Remettre en charge la batterie de l'outil après utilisation"],
   "limits": {
-    "cannotDo": ["Percer des trous dans du béton"]
+    "cannotDo": ["Pour percer un mur en béton : utiliser un perfo / une perçeuse à percussions", "Parfois, il vaut mieux utiliser un simple tournevis, pour de petits travaux de précision notamment", "Pour percer plus proporement et en maitrisant l'angle : utiliser la perceuse à colonne"]
   },
-  "beforeStart": ["Vérifier que la perceuse est bien branchée", "Vérifier que la mèche est bien fixée"],
-  "operationSteps": ["Allumer la perceuse", "Mettre la mèche en contact avec le matériau", "Appuyer sur la gâchette pour percer"],
-  "ppe": ["Casque de protection", "Gants de protection"],
-  "practicalGuides": [],
-  "manualUrl": "https://www.outilonline.com/catalog/bosch/notice_perceuse_PSB_universal_Bosch.pdf"
+  "manualUrl": "https://media.castorama.fr/is/content/Castorama/4007430213471_prd_FR_CFpdf"
 }

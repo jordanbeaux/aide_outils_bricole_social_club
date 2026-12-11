@@ -26,13 +26,12 @@ Chaque fiche suit la même structure. Les informations sont rédigées en franç
 | Rubrique | Contenu attendu |
 |---|---|
 | Identification | Nom reconnaissable, photo de la machine, marque et modèle exact |
-| À quoi sert-elle ? | Description courte et exemples d’utilisation appropriés |
-| Limites d’utilisation | Limites essentielles |
-| Avant de commencer | Vérifications propres au modèle |
-| Comment l’utiliser ? | Étapes principales, dans l’ordre |
-| EPI nécessaires | Équipements requis, renseignés pour la machine et l’opération concernées |
-| Petits gestes pratiques | Pour chaque geste : nom, préparation, précautions, étapes et vérifications avant réutilisation |
-| Notice complète | Lien facultatif vers la notice du fabricant correspondant au modèle |
+| A quoi ça sert ? | Description courte de l’utilisation appropriée |
+| EPI (équipement de protection individuelle) | Équipements requis, renseignés pour la machine et l’opération concernées |
+| Comment utiliser | Étapes principales, dans l’ordre |
+| Gestes d'entretien/maintenance | Pour chaque geste : nom, préparation, précautions, étapes et vérifications avant réutilisation |
+| Limites d'utilisation | Limites essentielles |
+| Notice fabricant | Lien facultatif vers la notice du fabricant correspondant au modèle |
 | Accessoires compatibles | Facultatif et hors périmètre de la première version |
 
 Les consignes d’utilisation, de sécurité et les gestes pratiques doivent correspondre à la référence exacte de la machine, s’appuyer sur sa notice et être relus par une personne qui la connaît. Aucun contenu générique ne doit être présenté comme une consigne validée. Les photos et documents ajoutés doivent pouvoir être publiés.

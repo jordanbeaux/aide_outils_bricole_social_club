@@ -1,23 +1,30 @@
 {
   "slug": "scie-a-ruban",
   "name": "Scie à ruban",
-  "brand": "",
-  "model": "",
+  "brand": "Tutu",
+  "model": "titi",
   "photo": {
-    "src": "",
-    "alt": ""
+    "src": "assets/scie_ruban.png",
+    "alt": "scie_ruban"
   },
-  "summary": "",
+  "summary": "La scie a ruban ne sert pas à couper des rubans", 
   "uses": {
-    "description": "",
-    "examples": []
+    "description": "Scier (découper de petites pièces de bois)"
   },
+  "ppe": ["Casque anti-bruit", " lunettes/masque anti-poussière", "les proposer aux bricoleur·euses autour de soi"],
+  "operationSteps": [
+    "Si tu découvres l'outil, demande à la personne bénévole une explication complète",
+    "Avant tout, vérifier que les éléments de l'outil sont bien en place (lame, table de coupe) et penser à s'équiper d'EPI",
+    "Éviter que tout élément pendant ne se retrouve près de la lame : cheveux, câble d'alimentation de la scie, vêtements, écharpe, cordons de sweat, etc.",
+    "Préparer la pièce : enlever les clous, vis et autres pièces métalliques dans le bois à découper, car la lame ne supporte pas le métal",
+    "Si besoin, s'aider d'un tracé au crayon ou d'un guide, et prendre en compte l'épaisseur de la lame dans la découpe finale",
+    "Important : tendre la lame avant utilisation en abaissant le levier, puis la détendre après utilisation en relevant le levier",
+    "Tenir la pièce de bois à travailler avec les deux mains et faire attention à ne pas passer les doigts devant la lame",
+    "Mettre l'outil en marche avant le contact avec la pièce à usiner, afin qu'il attaque la matière à pleine vitesse, puis avancer doucement"
+  ],
+  "practicalGuides": ["Changer/affuter la lame", "Nettoyer/dépoussiérer les volants"],
   "limits": {
-    "cannotDo": []
+    "cannotDo": ["- Pour des découpes bien droites, ou pour du débit, utiliser une scie circulaire ou la scie sur table"]
   },
-  "beforeStart": [],
-  "operationSteps": [],
-  "ppe": [],
-  "practicalGuides": [],
-  "manualUrl": ""
+  "manualUrl": "https://media.castorama.fr/is/content/Castorama/4007430304865_prd_frpdf"
 }

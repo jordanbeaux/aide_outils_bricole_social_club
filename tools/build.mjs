@@ -56,24 +56,12 @@ function validateMachine(machine, sourceName) {
 
   assertObject(machine.uses, `${label} uses`);
   assertString(machine.uses.description, `${label} uses.description`);
-  assertStringArray(machine.uses.examples, `${label} uses.examples`);
   assertObject(machine.limits, `${label} limits`);
   assertStringArray(machine.limits.cannotDo, `${label} limits.cannotDo`);
-  assertStringArray(machine.beforeStart, `${label} beforeStart`);
   assertStringArray(machine.operationSteps, `${label} operationSteps`);
   assertStringArray(machine.ppe, `${label} ppe`);
 
-  if (!Array.isArray(machine.practicalGuides)) {
-    throw new Error(`${label} practicalGuides must be an array`);
-  }
-  machine.practicalGuides.forEach((guide, index) => {
-    const guideLabel = `${label} practicalGuides[${index}]`;
-    assertObject(guide, guideLabel);
-    assertString(guide.title, `${guideLabel}.title`, { required: true });
-    for (const field of ["preparation", "precautions", "steps", "checks"]) {
-      assertStringArray(guide[field], `${guideLabel}.${field}`);
-    }
-  });
+  assertStringArray(machine.practicalGuides, `${label} practicalGuides`);
 
   if (machine.manualUrl) {
     let url;
@@ -117,8 +105,9 @@ function list(values, placeholder, ordered = false) {
   return `<${tag}>${values.map((value) => `<li>${text(value)}</li>`).join("")}</${tag}>`;
 }
 
-function details(title, body) {
-  return `<details class="info-section"><summary>${escapeHtml(title)}</summary><div class="section-body">${body}</div></details>`;
+function details(title, body, open = true) {
+  const openAttribute = open ? " open" : "";
+  return `<details class="info-section"${openAttribute}><summary>${escapeHtml(title)}</summary><div class="section-body">${body}</div></details>`;
 }
 
 function missingRequiredContent(machine) {
@@ -128,56 +117,31 @@ function missingRequiredContent(machine) {
     ["photo", machine.photo.src],
     ["résumé", machine.summary],
     ["description des usages", machine.uses.description],
-    ["exemples d’utilisation", machine.uses.examples],
-    ["limites d’utilisation", machine.limits.cannotDo],
-    ["vérifications avant utilisation", machine.beforeStart],
     ["étapes d’utilisation", machine.operationSteps],
     ["EPI", machine.ppe],
+    ["limites d’utilisation", machine.limits.cannotDo],
   ];
-  const missing = required
+  return required
     .filter(([, value]) => Array.isArray(value) ? value.length === 0 : !value.trim())
     .map(([label]) => label);
-  const guideFields = [
-    ["preparation", "préparation"],
-    ["precautions", "précautions"],
-    ["steps", "étapes"],
-    ["checks", "vérifications"],
-  ];
-  for (const guide of machine.practicalGuides) {
-    for (const [field, label] of guideFields) {
-      if (guide[field].length === 0) missing.push(`${guide.title} : ${label}`);
-    }
-  }
-  return missing;
 }
 
 function renderMachineSections(machine) {
-  const examples = machine.uses.examples.length
-    ? `<h3>Exemples</h3>${list(machine.uses.examples, "")}`
-    : `<p class="placeholder">Exemples adaptés à ce modèle à renseigner.</p>`;
   const limits = list(machine.limits.cannotDo, "À compléter à partir de la notice du modèle exact.");
   const guides = machine.practicalGuides.length
-    ? machine.practicalGuides.map((guide) => `
-      <article class="guide">
-        <h3>${escapeHtml(guide.title)}</h3>
-        <h4>Préparation</h4>${list(guide.preparation, "À préciser pour ce geste.")}
-        <h4>Précautions</h4>${list(guide.precautions, "À préciser pour ce geste.")}
-        <h4>Étapes</h4>${list(guide.steps, "À documenter d’après la notice.", true)}
-        <h4>Vérifications avant réutilisation</h4>${list(guide.checks, "À préciser pour ce geste.")}
-      </article>`).join("")
+    ? list(machine.practicalGuides, "")
     : `<p class="placeholder">Aucun geste pratique n’est renseigné. Ajouter ceux qui sont utiles à cette machine, à partir de sa notice.</p>`;
   const manual = machine.manualUrl
     ? `<p><a href="${escapeHtml(machine.manualUrl)}" target="_blank" rel="noopener noreferrer">Consulter la notice du fabricant <span aria-hidden="true">↗</span></a></p>`
     : `<p class="placeholder">Lien vers la notice fabricant à ajouter s’il est disponible pour le modèle exact.</p>`;
 
   return [
-    details("À quoi sert cette machine ?", `${paragraph(machine.uses.description, "À compléter avec une description adaptée au modèle exact.")}${examples}`),
-    details("Limites d’utilisation", limits),
-    details("Avant de commencer", list(machine.beforeStart, "Vérifications propres à la machine à renseigner.")),
-    details("Comment l’utiliser ?", list(machine.operationSteps, "Étapes à documenter d’après la notice du modèle exact.", true)),
-    details("EPI nécessaires", list(machine.ppe, "Équipements à préciser pour le modèle et l’opération concernés, selon la notice et les consignes de l’atelier.")),
-    details("Petits gestes pratiques", guides),
-    details("Notice complète", manual),
+    details("A quoi ça sert ?", paragraph(machine.uses.description, "À compléter avec une description adaptée au modèle exact.")),
+    details("EPI (équipement de protection individuelle)", list(machine.ppe, "Équipements à préciser pour le modèle et l’opération concernés, selon la notice et les consignes de l’atelier.")),
+    details("Comment utiliser", list(machine.operationSteps, "Étapes à documenter d’après la notice du modèle exact.", true)),
+    details("Gestes d'entretien/maintenance", guides),
+    details("Limites d'utilisation", limits, false),
+    details("Notice fabricant", manual, false),
   ].join("\n");
 }
 

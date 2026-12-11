@@ -25,15 +25,14 @@ Champs d’une fiche :
 | `brand`, `model` | Marque et modèle exacts |
 | `photo.src`, `photo.alt` | Chemin relatif depuis le projet, dans `assets/`, et description de l’image |
 | `summary` | Présentation courte de la machine |
-| `uses.description`, `uses.examples` | Utilité et exemples adaptés au modèle |
-| `limits.cannotDo` | Limites d’utilisation |
-| `beforeStart` | Vérifications propres à la machine |
-| `operationSteps` | Étapes principales, dans l’ordre |
+| `uses.description` | Description textuelle de l’utilité de la machine |
 | `ppe` | EPI nécessaires |
-| `practicalGuides` | Liste facultative de petits gestes |
+| `operationSteps` | Comment utiliser, avec les vérifications propres à la machine |
+| `practicalGuides` | Liste facultative de textes pour les gestes d’entretien/maintenance |
+| `limits.cannotDo` | Limites d’utilisation |
 | `manualUrl` | URL facultative de la notice fabricant |
 
-Chaque entrée de `practicalGuides` contient `title`, `preparation`, `precautions`, `steps` et `checks` ; ces quatre derniers champs sont des listes de textes. Les étapes sont générées sous forme de liste numérotée. Les champs de type liste contiennent des chaînes, par exemple `"beforeStart": ["Vérification à documenter"]`.
+`practicalGuides` contient directement une liste de textes. Les gestes sont générés sous forme de liste. Les champs de type liste contiennent des chaînes, par exemple `"practicalGuides": ["Remettre en charge la batterie"]`.
 
 Pour ajouter une photo, la placer sous `assets/` puis indiquer son chemin dans `photo.src`, par exemple `"assets/perceuse.jpg"`, et renseigner son texte alternatif. Une URL d’image distante n’est pas acceptée. Une notice externe doit utiliser une URL HTTP ou HTTPS.
 
